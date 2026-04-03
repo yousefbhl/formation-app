@@ -1,0 +1,20 @@
+<?php
+return [
+    'title'            => 'Formations',
+    'all'              => 'Toutes les formations',
+    'enroll'           => 'S\'inscrire',
+    'enrolled'         => 'Inscrit',
+    'no_seats'         => 'Plus de places disponibles.',
+    'already_enrolled' => 'Vous êtes déjà inscrit à cette session.',
+    'success'          => 'Inscription effectuée avec succès.',
+    'duration'         => 'Durée',
+    'level'            => 'Niveau',
+    'price'            => 'Prix',
+    'sessions'         => 'Sessions disponibles',
+    'start'            => 'Début',
+    'end'              => 'Fin',
+    'trainer'          => 'Formateur',
+    'capacity'         => 'Capacité',
+    'mode'             => 'Mode',
+    'city'             => 'Ville',
+];

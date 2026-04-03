@@ -1,0 +1,20 @@
+<?php
+return [
+    'title'            => 'Trainings',
+    'all'              => 'All Trainings',
+    'enroll'           => 'Enroll',
+    'enrolled'         => 'Enrolled',
+    'no_seats'         => 'No seats available.',
+    'already_enrolled' => 'You are already enrolled in this session.',
+    'success'          => 'Successfully enrolled.',
+    'duration'         => 'Duration',
+    'level'            => 'Level',
+    'price'            => 'Price',
+    'sessions'         => 'Available Sessions',
+    'start'            => 'Start',
+    'end'              => 'End',
+    'trainer'          => 'Trainer',
+    'capacity'         => 'Capacity',
+    'mode'             => 'Mode',
+    'city'             => 'City',
+];
